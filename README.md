@@ -37,3 +37,10 @@ Vercel should deploy the pushed commit automatically if the GitHub repository re
 - `assets/css/custom.css` — responsive visual styling.
 - `content/projects/` — individual project overview pages.
 - `content/about/_index.md` — About page copy.
+
+## Recent layout notes
+
+- The portfolio uses a custom header and page layouts on top of the Hyde Hugo theme.
+- Custom CSS is served from `static/css/custom.css` (the source copy is also kept in `assets/css/custom.css`).
+- External Markdown links open in a new tab with `noopener noreferrer`.
+- There is intentionally no Posts navigation item. Add a `content/posts/` section only if you decide to publish blog articles; project write-ups belong in `content/projects/`.

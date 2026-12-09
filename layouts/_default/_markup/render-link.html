@@ -1,0 +1,2 @@
+{{- $destination := .Destination -}}
+<a href="{{ $destination | safeURL }}"{{ with .Title }} title="{{ . }}"{{ end }}{{ if or (strings.HasPrefix $destination "https://") (strings.HasPrefix $destination "http://") }} target="_blank" rel="noopener noreferrer"{{ end }}>{{ .Text | safeHTML }}</a>

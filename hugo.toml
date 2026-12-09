@@ -4,7 +4,7 @@ title = 'Gavin Lee | Computer Science Portfolio'
 theme = 'hyde'
 
 [params]
-  description = "I'm a Computer Science student at the University of Victoria, interested in software development, machine learning, and turning ideas into practical technology."
+  description = 'Gavin Lee is a Computer Science student at the University of Victoria interested in software development, machine learning, and practical technology.'
   copyright = '© 2026 Gavin Lee'
 
 [[menu.main]]

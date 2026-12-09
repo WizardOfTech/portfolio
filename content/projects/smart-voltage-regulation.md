@@ -20,6 +20,6 @@ Established a QA testing protocol using a data logger and multimeter to check vo
 
 Authored technical documentation covering:
 
-- Wind turbine AC/DC conversion.
-- Buck converter selection.
-- Component trade-offs.
+- Wind turbine AC/DC conversion
+- Buck converter selection
+- Component trade-offs

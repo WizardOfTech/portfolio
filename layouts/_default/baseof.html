@@ -19,35 +19,8 @@
   <link rel="apple-touch-icon-precomposed" sizes="144x144" href="{{ "apple-touch-icon-144-precomposed.png" | relURL }}">
   <link rel="shortcut icon" href="{{ "favicon.png" | relURL }}">
 </head>
-<body class="{{ .Site.Params.themeColor }} {{ if .Site.Params.layoutReverse }}layout-reverse{{ end }}">
-  <aside class="sidebar">
-    <div class="container sidebar-sticky">
-      <div class="sidebar-about">
-        <a href="{{ .Site.Home.RelPermalink }}"><h1>{{ $siteTitle }}</h1></a>
-        <p class="lead">
-          {{ with .Site.Params.description }}
-            {{ . }}
-          {{ else }}
-            An elegant open source and mobile first theme for <a href="https://gohugo.io">Hugo</a>.
-          {{ end }}
-        </p>
-      </div>
-      <nav aria-label="Main navigation">
-        <ul class="sidebar-nav">
-          <li><a href="{{ .Site.Home.RelPermalink }}">Home</a></li>
-          {{ if .Site.Menus.main }}
-            {{ range .Site.Menus.main }}
-              <li><a href="{{ .URL }}">{{ .Name }}</a></li>
-            {{ end }}
-          {{ else }}
-            <li><a href="{{ "about/" | relURL }}">About</a></li>
-            <li><a href="{{ "posts/" | relURL }}">Posts</a></li>
-          {{ end }}
-        </ul>
-      </nav>
-      <p>{{ with .Site.Params.copyright }}{{ . }}{{ else }}&copy; {{ now.Format "2006" }}. All rights reserved.{{ end }}</p>
-    </div>
-  </aside>
+<body>
+  {{ partial "sidebar.html" . }}
   <main class="content container">
     {{ block "main" . }}{{ .Content }}{{ end }}
   </main>
