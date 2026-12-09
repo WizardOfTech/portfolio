@@ -1,30 +1,14 @@
----
-draft: false
-title: 'Gavin Lee'
----
++++
+title = 'About Gavin'
+draft = false
+description = 'About Gavin Lee, a Computer Science student at the University of Victoria.'
++++
 
-# Hi, I'm Gavin.
+I'm a Bachelor of Science student in Computer Science at the **University of Victoria**, specializing in **Software Systems** with a **Business minor**.
 
-I'm a Computer Science student at the University of Victoria in British Columbia.
+I'm interested in software development, machine learning, and building practical solutions to real-world problems. Through hackathons, academic work, and industry-guided projects, I've explored application development, data analysis, augmented reality, and technical prototyping.
 
-I enjoy building software, experimenting with machine learning, and developing practical solutions to real-world problems.
+Outside of technology, I enjoy contributing to community initiatives and working with others on projects that have a positive impact.
 
-[GitHub](https://github.com/WizardOfTech) · [LinkedIn](https://www.linkedin.com/in/gavinleecs/)
-
----
-
-## About Me
-
-I'm interested in software development, problem-solving, and exploring how technology can be used to make a difference.
-
-## Featured Projects
-
-I'm currently putting together a collection of projects that demonstrate my programming and problem-solving skills.
-
-## Technical Skills
-
-I'm continuing to develop my skills in programming, software design, and machine learning.
-
-## Contact
-
-Feel free to connect with me through [LinkedIn](https://www.linkedin.com/in/gavinleecs/).
+- [GitHub](https://github.com/WizardOfTech)
+- [LinkedIn](https://www.linkedin.com/in/gavinleecs/)

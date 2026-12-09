@@ -1,0 +1,8 @@
+<header class="site-header">
+  <div class="nav-shell">
+    <a class="brand" href="{{ .Site.BaseURL }}" aria-label="Gavin Lee home"><span class="brand-mark">GL</span><span class="brand-name">Gavin Lee</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      {{ range .Site.Menus.main }}<a href="{{ .URL }}">{{ .Name }}</a>{{ end }}
+    </nav>
+  </div>
+</header>
