@@ -1,11 +1,11 @@
 {{ define "main" -}}
 <article class="project-detail">
-  <a class="back-link" href="/#projects">Back to selected projects</a>
+  <a class="back-link" href="/#projects">← Back to selected projects</a>
   <p class="eyebrow">{{ .Params.projectDate }}{{ with .Params.category }} · {{ . }}{{ end }}</p>
   <h1>{{ .Title }}</h1>
   <p class="project-detail-lede">{{ .Description }}</p>
   {{ with .Params.tools }}<div class="tag-list project-detail-tags">{{ range . }}<span>{{ . }}</span>{{ end }}</div>{{ end }}
   <div class="project-detail-body">{{ .Content }}</div>
-  <a class="back-link bottom-back" href="/#projects">Return to all projects</a>
+  <a class="back-link bottom-back" href="/#projects">← Return to all projects</a>
 </article>
 {{- end }}

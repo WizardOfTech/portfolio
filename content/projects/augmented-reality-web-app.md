@@ -18,7 +18,8 @@ Worked as part of a three-person team to develop the project and deliver a live 
 
 ## Project focus
 
-- Augmented reality web experience
-- Gesture-controlled puppet interaction
-- Integrated audio and visual features
+- Augmented reality web experience.
+- Gesture-controlled puppet interaction.
+- Integrated audio and visual features.
 
+*The public project description is based on the information currently listed on my resume. More implementation details and a demo can be added as the project materials are gathered.*

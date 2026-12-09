@@ -18,7 +18,8 @@ Contributed to the project as part of a five-member team and presented the machi
 
 ## Technical work
 
-- Used Python for model development
-- Applied Scikit-learn to build a linear regression model
-- Worked with preprocessed Kepler Objects of Interest data
+- Used Python for model development.
+- Applied Scikit-learn to build a linear regression model.
+- Worked with preprocessed Kepler Objects of Interest data.
 
+*The model's metrics, dataset size, and validation approach are not included here because they were not specified in my current resume.*
